@@ -8,50 +8,52 @@
       <linn>Tallinn</linn>
       <maakond>Harjumaa</maakond>
     </elukoht>
+    <pilt>data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhISEhIVFhUVFRUVFRUVFRUVFRUVGBUXFhUVFxUYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGBAQGi0lHyYvLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKy0tLS0tLS0rLS0tLS0tLS0tLS0tLf/AABEIARIAuAMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAAAQIDBAUGBwj/xAA8EAACAQIDBgQDBgQFBQAAAAAAAQIDEQQhMQUSQVFhcQYigZGhscETMkJS0fAHFCPhFkNicvEVM4KSov/EABkBAQEBAQEBAAAAAAAAAAAAAAABBAIDBf/EACERAQEAAgICAgMBAAAAAAAAAAABAhEDIRIxBEETMlFh/9oADAMBAAIRAxEAPwD2EAA6AAAAAAAAAAAIKACAAAAAIAoCCgIAAAAwABAAAEAAAkAAAAAAAAAAACOvVUVdkD2yrXx0I3zWWrbsl0vzMPFY11bynJwpXtFJ2lK2snbRcuxj19oUE/JNqzy83l7+a/yOLnI7mFrqntiP5Zrrutx734LvYkWLm1eK+MXkcd/iKS1lTlyacov3y+RHS8QNNyhNQfFap9/22c/kjr8VdxSrKV021Jaq9rdeo+M3ezfrkczhNvwq23vLNPVP49UX8btKO51btb52fHW535Rzcb6aE9o7rS3ZyvpurhzeeSHQ2lG9pJx4K9rX5bybV+l7nP09rwj5nm3kuSim0vq/UV7YpyutXpdeW3S/EnnDwrqoVEx5gbMxju4vhms3pw1/ept0ql0juXbmzSQAAqEAAAQAACQAAAAAAAAixNeMIuUnZLUgfOaSbeSRyfiDxJFKUKbTejlwXqYniTxa6jcKWnL6t8OyOchhpSadSV+SWS7JcjPycv1Gnj4vvJdnipzStLJZLlblcilhXq5/UrYvaMYPcjw5fVlVVqrzUUuri2/fMzNC/Oh1vx+6ylWevC/R/JsinUqJZxt2RRrYyXH9fmWFh88fUpO98ly/QvS8UuW7FO/rxy/VnPV8XJ5OzXx7XKELKcWr23l8Gn9D1np53276htHK8nnp/YleK3tbLlql3sjiZ45qeT5vXV/v5Gzgcde12ut2/oznTrp0WFxs6clJ3cdE27Rt04o77Z+MtCM/wtXyu1bmuTPMYXa+6mukr2Z0PhLacbSozvG2cW+HNXXA9OPLVeXJjubelQY4p7LnenHpdeibS+BcNLKQAAoQBRAJAAAAAACHF4mNOEpydoxTk30R5J4n8VVcXJwheNNPKMfxdZczoP4m7Ya3cNF2TSnUfT8Mfhf2PMqtWXZcuLXXoZ+XPvUaeLDryrWpYmnRV5tOfBa2/VkFXakpaZX1befZcvQ52ri3fy2v2v8A8EuGxFryecuC9+J4+L28m+pU6a3pa8uvIo4vxDPSKXYzKspPOWr0X9uBtbD2FvvzR9BMZO6vdZ1PadaT0b7Nj6tao9YtvrFHoOF2BBL7qJv+hw4xXsTc/jqR5bVwM5ZtL99BkcDKN3bv2PVIbFS4EOM2JFq1h5lwjyXHpqzS0JNn7Qs1f+5123dhJJtLujg8RQ+zna7PTGyx5ZS43bsqeJVrrR5pp5mnsfFb0r35Z2zS0b69jiMLi5Ryeh1vg9qddJ5ZO/s7Mnj2nl09l2FP+mo/ly9FlrxNQ5/wrLytcpSXorW+B0Bqx9MmXsgAB0gEFEAkAAABGKJLQDxPxliL4qvKWdptL08q+RxmJnKcnG/f9Do/FdT+tUkvzzfrvWXzb9DkHU4cX+3mY57tbPqRp08HBZXbfTMtrC2Xl1+RTwdVZWyvq+JqYjE2UacItyets7t6WOcnphFbA4NzqJatHoeysLupcNPYydg7JdKO9NeZ5evFfvkdTSpafvSxzbt6a1FynAlcLjKKzsTZBxUcqSIatMstEUwMfH4VSVjzzxnsKy+0ij0+sjE21ht+lOL4rIY3VLNx43GVlZnR+DMTJV6dtb7vdPJet7GDjadnJPg7djV8CtvF0I85xy9bmj2zen0L4fwjp0431au+nT4I1SGjNWRMe8Z6QAAqEAAAeAAFAyvK0ZPkmPIcZ/25/wC1/Ig+fNq1N9VJX0ef/s39TmVUze6s236I16tRf1ot5tX9UzKjWu9yKsr5vizLjGy10OwtjynaWvLqzuNh+H403vyV5vO/Loh3hjDqNCCtwNynPKyV5PhyPG7te0upolGhvP8A0x+ZoU6JkV6WItlKMehWgq71qNdr2LqRe3SukOkrFDAVmrKUr9y5WnZF6cdlm4rOTSXNvIza+0qC/wA2PuRY6pGTs473QgobOS/y4rvmx06kTRrwn9ycZLoypiVk13L0dm0l+BLtk/co4iDi7N3XB8V3JoryPxXhnCvPk3cm8GLdxVCSdvPGz5XdjX8eYXzxl+ZW9TC8N4hwrQ5xkn7PQ98b08Mp2+kMFFLPNt6uX0/sX0V8DUUoRktGkywaGQAwEKgAQAHiiAFKNmrprmKAHzFt6j9niq9PTdqTj6KWRnYGN5RjxcrfE7/+JmwnTxdSvBXpzalJ8Izdk19fU43YtG+KpLnURmvW2rGenruCp7tOEeiNDDNU1dvN5tlVRzj0MzbsatVOnSe7wbetuNupmladJdoeMMPTbTbnJJtqC3tM9dCTZ/ielNX3KkFdrzRaTa4K18znK3hxOnGDpzTXlk4re3087t3XH5m5szA1IU/stxbrd3Kfmk3a2nouJ7XDFxLltsfzsZShp5nlY1K0luGGqSilZaO+fPpyRbjV8ubv2PK3T08N+lFYrdnUdtEnp9TI2ztPF/ZSqQ3aUE1He3d6TvxS4Gk6lpyurrinxQtbZe/nG6us0nk11WjO8bDLG605LYu3sbJO8lUSi5NSi4SydrKSyzWeaepu7O2wq6434xatKL6osf4fUU/O1fglGK+BDQ2TFTvBbtuRcrPpxjL91j+OMNvYdy4xaa/fqcRs+k3WptK92voek+JqL/l6yf5WzkPC1G6lJJXho2r2yEy1jtPDyyke/wCz6W5TjHkl8iwUtiVHLD0ZS1cI372Lpsl3GDKatgABCuQAgoDwAAoAAA87rU5VatdTk3GUpR3X923Y88xOyZYXGUlL810+dn/weq4rDfZ16ieje8vb/g57auD/AJqd8rUs07Z3fD4fA+fjbjbK+tnjMpLP5GtQabzLP8pfNZFGgrNLoatGdjj7SI6UZJ2eatrfO/DKxYhTvwyFlmmuY+EbJJaJHcLGbi1rwSGYeGWRHjasW5SlLdpw1beXUds3HU5Q36clKL0kmmmc629J0q142n3NTCu8eRg7S2lRdVU3NKUlkuPfoa+yqqacW81x5ovpzl2uThzdxs4xish08iliZtr0FqeO2Vtik6kKkVxX1M/ZWzYQpPd1lqut3+vwNml959vqJsejv4hK3ldT3Wr+RdbmjCzG2/x3mzaLhSpxeqik+9iwKIb5NPk27uwAAVCAAASAABQAABjeI8NeMai1i7Pszm8LHdlKL46PmdziKSnGUXxTRx8qbi3FpXTs0+DMnNjrLbd8fPeFxqpONn2LFObI6sbMKcsjwr3waEJDpydrIr0mPp11w0+ZYtZ20Nlb8XB2lB6p5XK+H2KoQ3YeVcorI15TuPjUVixfKuensWN73V+bVzWwNBR7kmIqR/fzKrqJWFLWnU0MvEVFdof/ADTXHLTsVcVHzHFMSUM97szX8LYe9be4Qi/d5L6+xjyyUmuCfyOr8JQX2Lnxk7u6s1krJr39z34sd2PDmz8ccv8AW0AohsfOAgogCMURgBIKIAUoAAAYfiPC5faR+9o1z5W6m4ZXiGnJ01KKbcJxm0vxKLu0cZzcd4ZXHLcchLG506c01Np3TyzSLFNanMYvam9iXXkmlfdimtbuy+vsjp6cszHnjJ6b+PK29rUNHbkzKxmOdOKUYSm7aRt9TVpSKmJprX2PP09Pvtz1XbOIkvLTcejsn8SKniMS1xXef9jqaEVxSb56kssPCzyXsdxow5sMZrxcc6FaWbtf/dJsZDB4lPKckvh/9HYQpRWeRDi53Ltc+ffUxZWz99XjKbllldJZ+hqY/wC/6Iz4JpruXMTK7uefus9WtiYilTqOpWnGMYp5yeTb4Lm9cjp9i3lGpVaaVWbnBPJqFlGN1wvu73/kZvhXAxdNznCMry8u8k7W4q+mp0Zu4sdYx87ny3nSAAHq8AIKNARiiMAqUAAAAAAURoAA5jxXs+DW8orezs7Z8Lv4GVTWR1u2IxVKc3wi/wCy9zk8OZeb3Gv4+9VKnkJPP1HLK5G1wM9jVs6mmTKlcjpMmjKwxdIZUdSGdEs1KhVrTsi1VCvnZD6UXJ7qzbskhk7tm74Uw6dWTau4xv2bdvcuGG7I8c+TxlrpsDh1Tpxgvwq3rxZOAG98y3ZAYAyoQQViMBGAjAKmAACgAABJPIbGm+Y7iTJgcx4qnW+z3VC8LpylG7dlwceXXoYVB5JrkehuJjbS2BGd5UrRlrb8LfbgzPy8Vyu41cPNMZ41zsnx9xk6hZq0JRe7OO6+T+j4kM6Nuq+KM/ca+qjjXQs8QuZDVwufQjhQCej6mKXArzqkroB9mVLaijLVnSeDaWVSfVR9s/qjn5Kx1XhOP9BvnOXwsvoevH3k8ObrCtkAA1MIAAARiMURhTWAMAqYBAAURysFmJuriAQve5NFCN8CNz3XZ6PR8nyAsNBEbGY+IDK+HjNWlFNdf3kY2M2S4Zw80eWrX6m+I5o4ywmXt1hyZY+nFVqa4FKtlqdbtPBxneUcpfB9/wBTl8ZH8LTT4pmbPC4tuHJMleCFcSOMGh0E2cOrEFXidj4fpbuHprmnL3bf1OSrRsmdJ4fx14Rg+Csv0PbhndePyP1kbIABpYwIAAA0UQBGAMAqS5JTRBKXJCKYFitK+gkY3Q1BCVn0ZQ6mrZPUMRC6sOmrjIy4MaEWHnfJ6omuRTpNNSXr2CvSclnJ9LZASOt1I5VL/wBytTotaFmlHnkNCN4eUs7sg2vspVY3jlOK8r5/6Wa0RskSyWapMrLuPPVUt5ZKzTs11LGGV2P8W0dytvLLfjf1WT+hl7Oxfncb8DFlNXT6ON8psninGKlRnLlZLu2l9TV8KvftySucp/EHOjFL8yftl9TqP4fPeoqXNR+R68Pt5c36uwq1FFXby0HJi/ZqUd1kVHRdMvY0VjPABAFEAQIRgDAKt7g2VG+o7dXMLNFFaScewOdyy5p6kNXD8UAUKvBklSPFFN5O5chLIB0JXGpcPYSSs7jnmioIxH2I4u/cemER1E1oFOdySaKidmRXM+MZqVRR/LH4vP8AQ4/AytVbPQtq7G+1cqkHab1T0l+jODjhpQrSjJWadmnwMnLLLuvo/Hylx1EXiaO/B9I/W50f8PU1Qhlrn6cDmdvVnFS5Wt8D0Twzg1Rw1JSy8kdeyOuD24+R1GzTlZOT4GfSrtZPQMTid7JafMhsaWJoQqJ6McZilZlhV2lzJoWgKSxrvZxLUJpgOEAALNh0ZtCXBTAkcUxIPgImLqUQ4mjxQlGpkWEVq9Pdd1oQTsji7MbSqEkkdBJ8xbiRY1OzsBNFkVSmKnYeERKHMydubGjWtJK046P8y/K/obcRJpnOWMs1XWOdxu48xwmB+2xf2U1aMHvTT5RtlbrkvU7fFSbkvguQ6psmn9rOulacoKEmuKTun30XZIdSh5rvgc8eHi9OXl/JdoN0Ungs2hkYno8kFRZDqbHSiPo0iCKpEloJkk6Q6EbFD0xByQE0m1xMSURwbpFRNfviOUwlEZ39/wBSiRzJNUV5aBRqAQ1Ybr6E1KdyarC6KOcWBaaGzVxYSuKUMTHRkMmhLgTXJKciBSHJhElSmUMTS3XdacTShK42dFehNjIjLzDprPuJiKW7K3t2FeaKptREmHY1DabswLu7cilGw+nIdUQQyloAtEALYMUDlTWMqAAAV1rLuvkAFgt0tCviwAgbhywAFgZMiQAUOQ4AAlpksXr2ADmijtP8PqVKYAWBYicRAKLFLUmloKASo6IAAR//2Q==</pilt>
+    <aine>
+      <nimetus>Matemaatika</nimetus>
+      <hinne>5</hinne>
+    </aine>
   </opilane>
   <opilane>
-    <nimi>Henry</nimi>
-    <isikukood>29145632422</isikukood>
-    <eriala>Juuksur</eriala>
-    <elukoht>
-      <linn>Rakvere</linn>
-      <maakond>Lääne-Virumaa</maakond>
-    </elukoht>
-  </opilane>
-  <opilane>
-    <nimi>Maksim</nimi>
-    <isikukood>340654354</isikukood>
-    <eriala>Tarkvaraarendaja</eriala>
-    <elukoht>
-      <linn>Tallinn</linn>
-      <maakond>Harjumaa</maakond>
-    </elukoht>
-  </opilane>
-  <opilane>
-    <nimi>Masha</nimi>
-    <isikukood>5926424332</isikukood>
+    <nimi>Oskar</nimi>
+    <isikukood>29365233</isikukood>
     <eriala>Noorem Tarkvaraarendaja</eriala>
     <elukoht>
       <linn>Tartu</linn>
       <maakond>Tartumaa</maakond>
     </elukoht>
+    <pilt>Pilt</pilt>
+    <aine>
+      <nimetus>Kehaline</nimetus>
+      <hinne>3</hinne>
+    </aine>
   </opilane>
   <opilane>
-    <nimi>Andrei</nimi>
-    <isikukood>3458375432</isikukood>
+    <nimi>Anton</nimi>
+    <isikukood>459769382</isikukood>
     <eriala>Juuksur</eriala>
     <elukoht>
-      <linn>Tallinn</linn>
-      <maakond>Harjumaa</maakond>
+      <linn>Pärnu</linn>
+      <maakond>Pärnumaa</maakond>
     </elukoht>
+    <pilt>Pilt</pilt>
+    <aine>
+      <nimetus>Vene keel</nimetus>
+      <hinne>3</hinne>
+    </aine>
   </opilane>
   <opilane>
     <elukoht>
-      <linn>s</linn>
-      <maakond>s</maakond>
+      <linn>Tartu</linn>
+      <maakond>Tartumaa</maakond>
     </elukoht>
-    <nimi>s</nimi>
-    <eriala>s</eriala>
-    <isikukood>s</isikukood>
+    <aine>
+      <nimetus>Matemaatika</nimetus>
+      <hinne>3</hinne>
+    </aine>
+    <nimi>Masha</nimi>
+    <eriala>Tarkvaraaendaja</eriala>
+    <isikukood>274264792</isikukood>
+    <pilt>oasfhoahfs</pilt>
   </opilane>
 </opilased>

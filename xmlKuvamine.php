@@ -11,6 +11,11 @@ function LisaOpilane()
     $xmlRoot->appendChild($xmlOpilane);
     $elukoht = $xmlDoc->createElement("elukoht");
     $xmlOpilane->appendChild($elukoht);
+    $aine = $xmlDoc->createElement("aine");
+    $xmlOpilane->appendChild($aine);
+    $pilt = $xmlDoc->createElement("pilt");
+    $xmlOpilane->appendChild($pilt);
+
     unset($_POST["submit"]);
     foreach ($_POST as $voti => $vaartus)
     {
@@ -18,6 +23,12 @@ function LisaOpilane()
 
         if ($voti == "linn" || $voti == "maakond")
             $elukoht->appendChild($kirje);
+        else if ($voti == "aine")
+            $aine->appendChild($xmlDoc->createElement("nimetus", $vaartus));
+        else if ($voti == "hinne")
+            $aine->appendChild($xmlDoc->createElement("hinne", $vaartus));
+        else if ($voti == "pilt")
+            $pilt->appendChild($kirje);
         else
             $xmlOpilane->appendChild($kirje);
     }
@@ -43,7 +54,11 @@ function erialaOtsing($paring){
         } else if (substr(strtolower($opilane->isikukood), 0, strlen($paring))
             == strtolower($paring)) {
             array_push($tulemus, $opilane);
+        } else if (substr(strtolower($opilane->aine->nimetus), 0, strlen($paring))
+            == strtolower($paring)) {
+            array_push($tulemus, $opilane);
         }
+
     }
     return $tulemus;
 }
@@ -78,6 +93,8 @@ if(!empty($_POST['otsing'])){
         <th>Isikukood</th>
         <th>Eriala</th>
         <th>Elukoht</th>
+        <th>Pilt</th>
+        <th>Aine</th>
     </tr>";
     foreach($tulemus as $opilane){
         echo "<tr>";
@@ -86,6 +103,9 @@ if(!empty($_POST['otsing'])){
         echo "<td>".$opilane->eriala."</td>";
         echo "<td>".$opilane->elukoht->linn.", ".
             $opilane->elukoht->maakond."</td>";
+        echo "<td>".$opilane->pilt."</td>";
+        echo "<td>".$opilane->aine->nimetus.", ".
+            $opilane->aine->hinne."</td>";
         echo "</tr>";
     }
     echo "</table>";
@@ -98,6 +118,8 @@ if(!empty($_POST['otsing'])){
         <th>Isikukood</th>
         <th>Eriala</th>
         <th>Elukoht</th>
+        <th>Pilt</th>
+        <th>Aine</th>
     </tr>
     <?php
     foreach($opilased->opilane as $opilane){
@@ -107,12 +129,15 @@ if(!empty($_POST['otsing'])){
         echo "<td>".$opilane->eriala."</td>";
         echo "<td>".$opilane->elukoht->linn.", ".
             $opilane->elukoht->maakond."</td>";
+        echo "<td><img src='".$opilane->pilt. "'</td>";
+        echo "<td>".$opilane->aine->nimetus.", ".
+            $opilane->aine->hinne."</td>";
         echo "</tr>";
     }
     }
     ?>
 </table>
-<h2>Auto sisestamine</h2>
+<h2>Õpilase lisamine</h2>
 <table>
     <form action="" method="post" name="vorm1">
         <tr>
@@ -135,11 +160,23 @@ if(!empty($_POST['otsing'])){
             <td><label for="maakond">Maakond:</label></td>
             <td><input type="text" name="maakond" id="maakond" ></td>
         </tr>
-
+        <tr>
+            <td><label for="pilt">Pildi URL:</label></td>
+            <td><input type="text" name="pilt" id="pilt" ></td>
+        </tr>
+        <tr>
+            <td><label for="nimetus">Aine:</label></td>
+            <td><input type="text" name="aine" id="nimetus" ></td>
+        </tr>
+        <tr>
+            <td><label for="hinne">Hinne:</label></td>
+            <td><input type="number" name="hinne" id="hinne" max="5" min="1"></td>
+        </tr>
         <tr>
             <td><input type="submit" name="submit" id="submit" value="Sisesta"></td>
             <td></td>
         </tr>
+
     </form>
     <?php
     if (isset($_POST["submit"])) {
