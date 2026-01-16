@@ -37,7 +37,7 @@ echo "1. õpilase nimi: ".$opilased->opilane[0]->nimi;
 //otsingu tulemus
 if(!empty($_POST['otsing'])) {
     $tulemus = erialaOtsing($_POST['otsing']);
-    foreach ($tulemus as $opilane) {
+
         echo "<table>
     <tr>
         <th>Õpilase nimi</th>
@@ -46,7 +46,7 @@ if(!empty($_POST['otsing'])) {
         <th>Elukoht</th>
     </tr>";
 
-
+foreach ($tulemus as $opilane) {
         echo "<tr>";
         echo "<td>" . $opilane->nimi . "</td>";
         echo "<td>" . $opilane->isikukood . "</td>";
