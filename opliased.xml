@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opilased>
+  <opilane>
+    <nimi>Juku</nimi>
+    <isikukood>1234562323</isikukood>
+    <eriala>Tarkvaraarendaja</eriala>
+    <elukoht>
+      <linn>Tallinn</linn>
+      <maakond>Harjumaa</maakond>
+    </elukoht>
+  </opilane>
+  <opilane>
+    <nimi>Henry</nimi>
+    <isikukood>29145632422</isikukood>
+    <eriala>Juuksur</eriala>
+    <elukoht>
+      <linn>Rakvere</linn>
+      <maakond>Lääne-Virumaa</maakond>
+    </elukoht>
+  </opilane>
+  <opilane>
+    <nimi>Maksim</nimi>
+    <isikukood>340654354</isikukood>
+    <eriala>Tarkvaraarendaja</eriala>
+    <elukoht>
+      <linn>Tallinn</linn>
+      <maakond>Harjumaa</maakond>
+    </elukoht>
+  </opilane>
+  <opilane>
+    <nimi>Masha</nimi>
+    <isikukood>5926424332</isikukood>
+    <eriala>Noorem Tarkvaraarendaja</eriala>
+    <elukoht>
+      <linn>Tartu</linn>
+      <maakond>Tartumaa</maakond>
+    </elukoht>
+  </opilane>
+  <opilane>
+    <nimi>Andrei</nimi>
+    <isikukood>3458375432</isikukood>
+    <eriala>Juuksur</eriala>
+    <elukoht>
+      <linn>Tallinn</linn>
+      <maakond>Harjumaa</maakond>
+    </elukoht>
+  </opilane>
+  <opilane>
+    <elukoht>
+      <linn>s</linn>
+      <maakond>s</maakond>
+    </elukoht>
+    <nimi>s</nimi>
+    <eriala>s</eriala>
+    <isikukood>s</isikukood>
+  </opilane>
+</opilased>
